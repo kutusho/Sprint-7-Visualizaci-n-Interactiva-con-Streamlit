@@ -1,70 +1,33 @@
-# Sprint 7 – Visualización Interactiva con Streamlit (Vehículos en EE.UU.)
+# Proyecto Sprint 7 - Tripleten de Iván Díaz
 
-## 📄 Descripción
-Proyecto correspondiente al **Sprint 7 del Bootcamp de Data Analytics – TripleTen**, enfocado en la creación de **visualizaciones interactivas** mediante **Streamlit**.  
-El objetivo fue transformar un análisis exploratorio tradicional (EDA) en una **aplicación web dinámica** que permita a cualquier usuario explorar los datos de vehículos en venta en Estados Unidos según sus características principales: precio, kilometraje, tipo, año y condición.
+Este proyecto corresponde al Sprint 7 del curso Tripleten de Iván Díaz, en el que se desarrolló una aplicación para la visualización y análisis de datos relacionados con vehículos en Estados Unidos. La aplicación permite interactuar con los datos a través de gráficos interactivos generados con Plotly y se ejecuta a través de una interfaz de usuario creada con Streamlit.
 
----
+## Estructura del Proyecto
 
-## 🎯 Objetivo
-Diseñar una aplicación interactiva que facilite la **exploración y análisis visual** de un dataset de automóviles, permitiendo filtrar, comparar y comprender la relación entre variables numéricas y categóricas.
+Este repositorio contiene los siguientes archivos y directorios:
+main/
+├── notebooks/ # Notebooks para análisis y exploración de datos
+├── .gitignore # Archivos que se excluyen del control de versiones
+├── README.md # Este archivo de documentación
+├── app.py # Aplicación principal de Streamlit
+├── requirements.txt # Dependencias del proyecto
+├── .DS_Store # Archivos del sistema de macOS
+└── vehicles_us.csv # Conjunto de datos sobre vehículos
+Descripción de Archivos
+app.py: Es la aplicación principal que ejecuta Streamlit. Contiene la lógica para la creación de gráficos interactivos como histogramas y gráficos de dispersión.
 
----
+vehicles_us.csv: Conjunto de datos que contiene información sobre vehículos en venta en los Estados Unidos, incluyendo detalles como el odómetro y el precio de los vehículos.
 
-## 🧩 Dataset
-- **Fuente:** `vehicles_us.csv`
-- **Descripción:** conjunto de datos con información sobre vehículos listados para venta en EE. UU.  
-- **Variables principales:**
-  - `price`: precio en USD  
-  - `odometer`: kilometraje  
-  - `model_year`, `manufacturer`, `condition`, `fuel`, `type`, `is_4wd`  
-  - `days_listed`: tiempo que el vehículo permaneció en venta  
+notebooks/: Directorio que contiene los notebooks de Jupyter utilizados para la exploración y análisis inicial de los datos.
 
----
+## Requisitos
+Para ejecutar el proyecto, asegúrate de tener las siguientes librerías instaladas:
 
-## 🧠 Metodología
+streamlit
 
-1. **Limpieza y preprocesamiento de datos**
-   - Manejo de valores faltantes en `model_year`, `odometer` y `is_4wd`.  
-   - Normalización de tipos de datos y detección de outliers.  
+pandas
 
-2. **Exploración inicial (EDA)**
-   - Histogramas de distribución de precios.  
-   - Análisis de correlación entre `price`, `odometer` y `model_year`.  
+plotly
 
-3. **Construcción de la app con Streamlit**
-   - Panel lateral para filtros: fabricante, tipo de vehículo, rango de precios.  
-   - Visualizaciones dinámicas con **Plotly** y **Matplotlib**.  
-   - Widgets interactivos (selectbox, slider, checkbox) para personalizar vistas.  
-
-4. **Despliegue**
-   - App publicada en Streamlit Cloud y vinculada al repositorio.  
-   - Interfaz limpia, responsive y con navegación intuitiva.
-
----
-
-## 📊 Resultados principales
-
-- La aplicación permite analizar más de **50 000 registros** de manera ágil e intuitiva.  
-- Se identificaron **patrones claros**:
-  - Los vehículos **más nuevos** y con **bajo kilometraje** presentan precios más altos.  
-  - Las **SUV** y **pickup trucks** dominan el mercado en volumen y valor medio.  
-  - La mayoría de autos con tracción 4WD pertenecen a fabricantes estadounidenses.  
-- La herramienta mejora la comprensión del mercado y puede ser usada por analistas o concesionarios.
-
----
-
-## 📈 Conclusiones
-Este proyecto demuestra la importancia de combinar **análisis de datos y visualización interactiva** para comunicar hallazgos de manera efectiva.  
-Streamlit permite llevar el análisis más allá del notebook, creando experiencias visuales que facilitan la exploración y la toma de decisiones informadas.
-
----
-
-## 🧰 Herramientas y tecnologías
-- **Lenguaje:** Python  
-- **Librerías:** pandas · numpy · plotly · streamlit · matplotlib  
-- **IDE:** Jupyter Notebook / VS Code  
-- **Despliegue:** Streamlit Cloud  
-- **Control de versiones:** Git + GitHub  
-
----
+## Licencia
+Este proyecto está bajo la Licencia MIT - consulta el archivo LICENSE.md para más detalles.
